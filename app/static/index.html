@@ -7,8 +7,15 @@
 <style>
   :root { color-scheme: light dark; --bord: #8884; --accent: #0D3B2E; }
   * { box-sizing: border-box; }
-  body { margin: 0; font: 16px/1.5 "Trebuchet MS", sans-serif; display: flex; flex-direction: column; height: 100vh; background: #f8fafc; }
-  header { padding: 12px 16px; border-bottom: 1px solid var(--bord); display: flex; gap: 12px; align-items: center; flex-wrap: wrap; background: var(--accent); color: #fff; }
+body {
+  margin: 0;
+  font: 16px/1.5 "Trebuchet MS", sans-serif;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: #f8fafc;
+  color: #111827;
+}  header { padding: 12px 16px; border-bottom: 1px solid var(--bord); display: flex; gap: 12px; align-items: center; flex-wrap: wrap; background: var(--accent); color: #fff; }
   header h1 { font-size: 18px; margin: 0; flex: 1; }
   header h1 small { font-size: 13px; font-weight: 400; opacity: .8; margin-left: 8px; }
   header input { background: #fff; color: #111; border: 0; }
@@ -22,12 +29,24 @@
   .sources { font-size: 12px; opacity: .85; margin: -4px 0 8px 4px; }
   .sources span { border-bottom: 1px dotted currentColor; cursor: help; margin-right: 10px; }
   form { display: flex; gap: 8px; padding: 12px 16px; border-top: 1px solid var(--bord); max-width: 700px; width: 100%; margin: 0 auto; }
-  textarea, input { font: inherit; padding: 8px 10px; border: 1px solid var(--bord); border-radius: 8px; background: transparent; color: inherit; }
-  textarea { flex: 1; resize: none; height: 46px; }
+textarea, input {
+  font: inherit;
+  padding: 8px 10px;
+  border: 1px solid #8884;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #111111;
+}  textarea { flex: 1; resize: none; height: 46px; }
   button { font: inherit; padding: 8px 16px; border: 0; border-radius: 8px; background: var(--accent); color: #fff; cursor: pointer; }
   button:disabled { opacity: .5; cursor: default; }
-  footer { text-align: center; padding: 10px 16px; font-size: 13px; color: #666; border-top: 1px solid var(--bord); background: #f8fafc; }
-  @media (prefers-color-scheme: dark) { :root { --accent: #14b8a6; } }
+footer {
+  text-align: center;
+  padding: 10px 16px;
+  font-size: 13px;
+  color: #333333;
+  border-top: 1px solid #ddd;
+  background: #ffffff;
+}  
 </style>
 </head>
 <body>
