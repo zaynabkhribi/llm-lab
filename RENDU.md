@@ -21,3 +21,9 @@ Le chemin S3 contient déjà la version (v1, v2). À quoi sert alors le versionn
 
 Pourquoi le retour à v1 a-t-il été si rapide ? Que faudrait-il prévoir si l'on déployait 20 versions successives ?
 ->Le retour à v1 était rapide car le modèle était déjà stocké dans S3 ; pour 20 versions, il faut prévoir un historique des déploiements, une gestion claire des versions et une procédure de rollback.
+
+quel modèle était en service après ce dernier commit, et pourquoi ?
+->Le modèle v2 était en service parce que le dernier commit a modifié le fichier deploy/modele.env pour pointer vers la version v2, déclenchant ainsi son déploiement.
+
+Pourquoi préfère-t-on, en production, la bascule par commit à la bascule directe ?
+->Parce que la bascule par commit laisse une trace dans Git, permet de suivre les changements, de les vérifier et de revenir facilement à une version précédente en cas de problème.
